@@ -12,6 +12,26 @@ An album application for couples, allowing them to store and cherish shared memo
 - Memory storage and management
 - User-friendly interface
 
+## Screenshots
+
+The photos are sample images.
+
+### Home page
+
+Countdown to the next meeting.
+
+![Home page](Screenshots/home.png)
+
+### Meetings
+
+![Meetings](Screenshots/meetings.png)
+
+### Album
+
+Photos from all meetings.
+
+![Album](Screenshots/album.png)
+
 ## Technologies Used
 
 - **Frameworks:** ASP.NET MVC, Entity Framework, Identity Framework
